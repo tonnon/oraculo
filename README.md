@@ -1,6 +1,6 @@
 <div align="center">
 
-# Oráculo
+# ▓ ORÁCULO ▓
 
 Chat com IA em formato de terminal retrô (tema CRT verde), com efeito de digitação e um assistente com personalidade fixa (system prompt de personagem, não genérico).
 
